@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "theme": {
+      "description": "Name of a Helix theme, built in or in Helix's themes folder",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

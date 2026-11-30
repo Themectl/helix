@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "config_dir": {
+      "description": "Helix's config folder, when it is not the default",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

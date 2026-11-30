@@ -1,0 +1,5 @@
+name = "helix"
+api = 1
+description = "Apply the theme to Helix"
+version = "0.1.0"
+palette = true
