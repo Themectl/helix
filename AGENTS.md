@@ -44,4 +44,13 @@ Changes go through OpenSpec: `/opsx:propose`, `/opsx:apply`,
 - Theme section: `helix = { theme = "catppuccin_frappe" }`.
 - Reload: SIGUSR1 to running `hx` processes on macOS and Linux (documented
   in helix's configuration docs); on Windows the change applies on the next
-  start or `:config-reload`.
+  start or `:config-reload`. Only the exact process name `hx` is signaled:
+  SIGUSR1 ends a process that does not handle it.
+- The palette-built theme has about 70 scopes (editor UI, syntax,
+  diagnostics, diff, markup) in `theme.js`. Other scopes fall back to
+  their parent scope.
+- Setting: `[helix] config_dir` overrides helix's config folder.
+- `check` looks for the plain line `theme = "themectl"`, not a `[theme]`
+  table.
+- The theme name is not checked. With a wrong name helix warns and uses its
+  default theme.
